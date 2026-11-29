@@ -9,8 +9,12 @@ updates:
     cooldown:
       default-days: 7
     groups:
+      github-actions-patch:
+        patterns: ['*']
+        update-types: [patch]
       github-actions:
         patterns: ['*']
+        update-types: [major, minor]
 
   - package-ecosystem: gomod
     directory: /
