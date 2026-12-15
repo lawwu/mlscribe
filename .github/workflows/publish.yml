@@ -133,10 +133,7 @@ jobs:
     permissions:
       id-token: write # PyPI trusted publishing
     steps:
-      - name: Download distribution packages
-        uses: actions/download-artifact@v8.0.2
+      - uses: lawwu/actions/publish-pypi@v1.1.0
         with:
-          name: python-packages
-          path: dist/
-      - name: Publish to PyPI
-        uses: pypa/gh-action-pypi-publish@v1.14.3
+          artifact: 'python-packages'
+          index: 'pypi'
