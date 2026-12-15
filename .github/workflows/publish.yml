@@ -133,7 +133,7 @@ jobs:
     permissions:
       id-token: write # PyPI trusted publishing
     steps:
-      - uses: lawwu/actions/publish-pypi@v1.1.0
+      - uses: lawwu/actions/publish-pypi@publish-pypi/v1.0.0
         with:
           artifact: 'python-packages'
           index: 'pypi'
